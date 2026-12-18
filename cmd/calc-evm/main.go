@@ -5,8 +5,8 @@ import (
 	"flag"
 	"log"
 
-	"github.com/madnikulin50/lowcode/agents/sdk"
-	calcevm "github.com/madnikulin50/lowcode/agents/services/calc-evm"
+	"github.com/madnikulin50/pnp-agent-sdk"
+	calcevm "github.com/madnikulin50/pnp-calc-evm"
 )
 
 func main() {
